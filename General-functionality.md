@@ -9,5 +9,7 @@ RTC has two stages in which the user interacts with the web application. The fir
 
 In the second stage, a new section is created for the user to select what type of graph they wish to add which displays the data from the connection they generated. In this section, they can select the graph type and what values should be displayed on the X and Y-axis. In the meanwhile, an Interval Dash object is triggered to begin ticking in the background. This object ticks every user-specified interval. Whenever this object ticks, RTC retrieves data from the created connection which it stores in a Store object. Whenever a new data is stored in this object, RTC will update the selectable items for the dropdown menus which allow the user to select an X and Y-variable.
 
-If the user has created any graphs, these graphs will also update the moment new data is stored in the Store object using an 'update_data' callback. It is through this cycle and change of events that make up the main functionality of RTC: 1. The interval ticks - 2. Data is retrieved - 3. X and Y items are updated - 4. Data is stored - 5. Graphs are updated - 6. Cycle repeats. 
+If the user has created any graphs, these graphs will also update the moment new data is stored in the Store object using an 'update_data' callback. It is through this cycle and change of events that make up the main functionality of RTC: 
+
+1. The interval ticks - 2. Data is retrieved - 3. X and Y items are updated - 4. Data is stored - 5. Graphs are updated - 6. Cycle repeats. 
 
