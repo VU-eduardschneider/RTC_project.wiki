@@ -6,7 +6,7 @@ In addition to providing visualization and connection capabilities, RTC was crea
 
 This wiki is composed of the following pages:
 
-**General functions** - An overview of the different components of RTC, how RTC works, and how these different components are related to each other. This section is important to understand in order to extend RTC with new connector types and graph options, as the decorators within Plotly Dash function using triggers on Dash objects.
+**General functionality** - A brief explanation on how Plotly Dash works and how RTC generally functions 'under the hood.'
 
 **How to extend connector types** - A guide for creating new connector types for connecting to a specific data source.
 
