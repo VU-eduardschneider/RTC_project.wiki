@@ -32,7 +32,8 @@ In `rtc_main.py`, locate the graph type dropdown Dash component and include a ne
         {'label': 'Your Graph Type', 'value': 'your_graph_type'}
     ],
     value='line'
-)```
+)
+```
 
 ### Step 2: Implement the graph type in the `add_delete_graph` callback function
 
@@ -50,4 +51,5 @@ Within `add_delete_graph`, add your graph type to the conditional statement with
         elif graph_type == 'your_graph_type':
             # Implement your custom graph here
             fig = px.your_plotly_function(data, x=x, y=y)
-            graph = dcc.Graph(id={'type': 'dynamic_graph', 'index': n_clicks}, figure=fig)```
+            graph = dcc.Graph(id={'type': 'dynamic_graph', 'index': n_clicks}, figure=fig)
+```
