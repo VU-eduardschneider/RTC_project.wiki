@@ -22,7 +22,8 @@ When the app is launched, the following events happen during the creation of a n
 
 In `rtc_main.py`, locate the graph type dropdown Dash component and include a new option, the label being the option the user reads within the app and the value being the id you attach to the app:
 
-```dcc.Dropdown(
+```
+dcc.Dropdown(
     id='dropdown_graph_type',
     options=[
         {'label': 'Line plot', 'value': 'line'},
@@ -39,17 +40,18 @@ In `rtc_main.py`, locate the graph type dropdown Dash component and include a ne
 
 Within `add_delete_graph`, add your graph type to the conditional statement with your Plotly Express graph type:
 
-```if graph_type == 'line':
-            fig = px.line(data, x=x, y=y)
-            graph = dcc.Graph(id={'type': 'dynamic_graph', 'index': n_clicks}, figure=fig)
-        elif graph_type == 'bar':
-            fig = px.bar(data, x=x, y=y)
-            graph = dcc.Graph(id={'type': 'dynamic_graph', 'index': n_clicks}, figure=fig)
-        elif graph_type == 'scatter':
-            fig = px.scatter(data, x=x, y=y)
-            graph = dcc.Graph(id={'type': 'dynamic_graph', 'index': n_clicks}, figure=fig)
-        elif graph_type == 'your_graph_type':
-            # Implement your custom graph here
-            fig = px.your_plotly_function(data, x=x, y=y)
-            graph = dcc.Graph(id={'type': 'dynamic_graph', 'index': n_clicks}, figure=fig)
+```
+if graph_type == 'line':
+    fig = px.line(data, x=x, y=y)
+    graph = dcc.Graph(id={'type': 'dynamic_graph', 'index': n_clicks}, figure=fig)
+elif graph_type == 'bar':
+    fig = px.bar(data, x=x, y=y)
+    graph = dcc.Graph(id={'type': 'dynamic_graph', 'index': n_clicks}, figure=fig)
+elif graph_type == 'scatter':
+    fig = px.scatter(data, x=x, y=y)
+    graph = dcc.Graph(id={'type': 'dynamic_graph', 'index': n_clicks}, figure=fig)
+elif graph_type == 'your_graph_type':
+    # Implement your custom graph here
+    fig = px.your_plotly_function(data, x=x, y=y)
+    graph = dcc.Graph(id={'type': 'dynamic_graph', 'index': n_clicks}, figure=fig)
 ```
