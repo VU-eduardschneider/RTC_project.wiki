@@ -1,10 +1,10 @@
 Welcome to the RTC_project wiki!
 
-Real-Time Charts (RTC) is a program developed for a Master's thesis on self-adaptive systems. The idea of the thesis was to create a tool that can assist in visualising results of experiments regarding self-adaptive artefacts in real time. The end result is RTC, a Plotly Dash app that has several connector types to connect to various data sources, as well as the ability to add & remove different graphs while an experiment is running.
+Real-Time Charts (RTC) is a [Plotly Dash](https://plotly.com/examples/) app developed for a Master's thesis on self-adaptive systems. The idea of the thesis was to create a tool that can assist in visualising results of self-adaptive artefacts and experiments in real time. RTC is the result of the thesis, a web app which utilizes data connectors to continuously ping for data from various sources and automatically updates any user-generated graphs as long as the connection is open.
 
-In addition to providing visualization and connection capabilities, RTC was created to be extendable. What this means is that users can add their own connection types and graph types to the program to satisfy their requirements for data ingestion and visualization.
+In addition to providing visualization and connection capabilities, RTC was created to be customizable. Users can program their own data connection types and graph types into RTC to adapt RTC to their requirements and environments. As long as RTC receives JSON-like data through a connection function, the app can automatically update its Plotly Express graphs accordingly.
 
-This wiki is composed of the following pages:
+Within this wiki, you will find the following pages:
 
 **General functionality** - A brief explanation on how Plotly Dash works and how RTC generally functions 'under the hood.'
 
@@ -12,4 +12,4 @@ This wiki is composed of the following pages:
 
 **How to extend graph options** - A guide for creating new graph options in RTC. 
 
-**Folders** - A brief overview of the different folders in this Github repo and their functions, some of which related to the Master's thesis this project was built for.
+**Folders** - A brief overview of the different folders in this Github repo and their functions.
